@@ -70,6 +70,9 @@ hi EndOfBuffer guibg=NONE ctermbg=NONE
 " Search for highlighted text with //
 vnoremap // y/\V<C-R>=escape(@",'/\')<CR><CR>
 
+" Ctrl+Backspace deletes a word (like typical word processors)
+inoremap  <esc><right>dbi
+
 let g:ale_fixers = {
 \  '*': ['remove_trailing_lines', 'trim_whitespace'],
 \  'python': ['black'],
@@ -114,8 +117,8 @@ augroup alefixprewrite
   au BufWritePre * ALEFix
 augroup END
 
-nmap <silent> <C-k> <Plug>(ale_previous_wrap)
-nmap <silent> <C-j> <Plug>(ale_next_wrap)
+nnoremap <silent> <C-k> <Plug>(ale_previous_wrap)
+nnoremap <silent> <C-j> <Plug>(ale_next_wrap)
 
 set foldlevel=99          " Max so we have granularity when folding
 
