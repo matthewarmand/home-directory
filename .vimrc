@@ -84,6 +84,7 @@ let g:ale_linters = {
 \  'dockerfile': ['hadolint'],
 \  'python': ['ruff'],
 \  'sh': ['shellcheck'],
+\  'vim': ['vint'],
 \  'yaml': ['yamllint'],
 \}
 let g:ale_use_global_executables = 1

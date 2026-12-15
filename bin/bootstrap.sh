@@ -63,6 +63,7 @@ base_system=(
   'vim-ale'
   'vim-fugitive-git'
   'vim-gitgutter-git'
+  'vint'
   'yamllint'
   'zsh'
 )
